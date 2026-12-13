@@ -1,0 +1,36 @@
+---
+import '../styles/global.css';
+import BaseLayout from '@chirag127/oriz-shell/BaseLayout.astro';
+import Footer from '@chirag127/oriz-shell/Footer.astro';
+import Header from '@chirag127/oriz-shell/Header.astro';
+
+export interface Props {
+  title: string;
+  description: string;
+}
+const { title, description } = Astro.props;
+const nav = [
+  { label: 'Health', href: '/health/' },
+  { label: 'Oriz home', href: '/' },
+];
+const crumbs = [
+  { label: 'Oriz', href: '/' },
+  { label: 'Health', href: '/health/' },
+];
+---
+<BaseLayout title={title} description={description} siteName="Oriz Health" siteUrl="https://oriz.in" breadcrumbs={crumbs}>
+  <Fragment slot="head">
+    <link rel="icon" href="/health/favicon.svg" type="image/svg+xml" />
+  </Fragment>
+  <Header slot="header" name="Oriz" section="Health" homeHref="/health/" badge="O" nav={nav} navLabel="Primary" allLabel="Health home" />
+  <slot />
+  <Footer
+    slot="footer"
+    name="Oriz Health"
+    blurb="Health guides and tools for India. Coming soon."
+    sectionTitle="Explore"
+    links={nav}
+    more={[{ label: 'GitHub', href: 'https://github.com/chirag127/oriz-health' }]}
+    credit="MIT open source."
+  />
+</BaseLayout>
