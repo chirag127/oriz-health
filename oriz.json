@@ -1,0 +1,16 @@
+{
+  "$schema": "https://oriz.in/oriz.schema.json",
+  "name": "Health",
+  "path": "/health/",
+  "category": "health",
+  "description": "ORIZ health category. Status: Coming soon.",
+  "status": "live",
+  "icon": "folder",
+  "items": [
+    {
+      "name": ".gitkeep",
+      "path": "/health/.gitkeep/",
+      "status": "planned"
+    }
+  ]
+}
