@@ -1,11 +1,43 @@
 ---
+import CardGrid from '@chirag127/oriz-shell/CardGrid.astro';
+import { Building2Icon, HomeIcon, PawPrintIcon, PillIcon } from 'lucide-react';
 import SiteLayout from '../layouts/SiteLayout.astro';
+
+const cards = [
+  {
+    title: 'Jan Aushadhi medicines',
+    href: '/shop/janaushadhi/',
+    description: 'Search generic medicines and compare prices. Not medical advice.',
+    icon: PillIcon,
+    arrow: true,
+  },
+  {
+    title: 'Government scheme finder',
+    href: '/civic/schemes/',
+    description: 'Find central government schemes, including health cover.',
+    icon: Building2Icon,
+    arrow: true,
+  },
+  {
+    title: 'Vet helplines',
+    href: '/find/vet-helplines/',
+    description: 'Official animal health helplines such as 1962.',
+    icon: PawPrintIcon,
+    arrow: true,
+  },
+  {
+    title: 'Oriz home',
+    href: '/',
+    description: 'Every Oriz category, guide and tool.',
+    icon: HomeIcon,
+    arrow: true,
+  },
+];
 ---
 <SiteLayout title="Oriz Health: coming soon" description="Health guides and tools from Oriz. Coming soon.">
-  <div class="mx-auto w-full max-w-3xl px-4 py-12 sm:px-6">
-    <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Oriz Health</h1>
-    <p class="mt-3 text-lg text-muted-foreground">Coming soon.</p>
-    <p class="mt-4">Health guides and tools are planned for a later wave. This page is the category home for now.</p>
-    <p class="mt-6"><a class="underline underline-offset-4" href="/">Back to Oriz home</a></p>
-  </div>
+  <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Oriz Health</h1>
+  <p class="mt-3 text-lg text-muted-foreground">Coming soon.</p>
+  <p class="mt-4 max-w-3xl">Health guides and tools are planned for a later wave. This page is the category home for now.</p>
+  <h2 class="mt-10 mb-4 text-xl font-semibold">Related on Oriz</h2>
+  <CardGrid items={cards} cols={2} label="Related on Oriz" />
 </SiteLayout>
