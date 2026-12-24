@@ -35,9 +35,11 @@ const cards = [
 ];
 ---
 <SiteLayout title="Oriz Health: coming soon" description="Health guides and tools from Oriz. Coming soon.">
-  <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Oriz Health</h1>
-  <p class="mt-3 text-lg text-muted-foreground">Coming soon.</p>
-  <p class="mt-4 max-w-3xl">Health guides and tools are planned for a later wave. This page is the category home for now.</p>
-  <h2 class="mt-10 mb-4 text-xl font-semibold">Related on Oriz</h2>
+  <h1 class="text-balance break-words text-3xl font-bold tracking-tight sm:text-4xl">Oriz Health</h1>
+  <div class="oriz-reading mt-3 max-w-3xl">
+    <p class="text-muted-foreground">Coming soon.</p>
+    <p class="mt-4">Health guides and tools are planned for a later wave. This page is the category home for now.</p>
+  </div>
+  <h2 class="mt-10 mb-4 text-balance break-words text-xl font-semibold">Related on Oriz</h2>
   <CardGrid items={cards} cols={2} label="Related on Oriz" />
 </SiteLayout>
