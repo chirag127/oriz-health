@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import PageFrame from '@chirag127/oriz-shell/PageFrame.astro';
+import PageFrame from '@chirag127/oriz-astro/PageFrame.astro';
 
 export interface Props {
   title: string;
@@ -31,9 +31,17 @@ const sidebar = {
   siteName="Oriz Health"
   siteUrl="https://oriz.in"
   breadcrumbs={crumbs}
-  header={{ name: 'Oriz Health', section: 'Health', homeHref: '/health/', nav, tools: related, allLabel: 'Health home' }}
+  header={{ name: 'Oriz Health', homeHref: '/health/', nav, tools: related, allLabel: 'Health home' }}
   sidebar={sidebar}
   footer={{
+    copyright: 'Open source under ',
+    license: 'MIT',
+    home: { label: 'Oriz home', href: '/' },
+    legal: [
+      { label: 'Privacy policy', href: '/legal/privacy/' },
+      { label: 'Terms of use', href: '/legal/terms/' },
+      { label: 'Cookies', href: '/legal/cookies/' },
+    ],
     name: 'Oriz Health',
     blurb: 'Health guides and tools for India. Coming soon.',
     sectionTitle: 'Explore',

@@ -19,7 +19,7 @@ for (const name of ['index.html', '404.html']) {
 
   test(`${name}: kit sidebar with site links`, () => {
     const html = page(name);
-    assert.match(html, /<nav aria-label="Sidebar"[^>]*class="hidden w-56 shrink-0 border-r p-3 md:block"/);
+    assert.match(html, /<nav aria-label="Sidebar"/);
     assert.match(html, /data-oriz-sidebar-heading[^>]*>Health</);
   });
 
