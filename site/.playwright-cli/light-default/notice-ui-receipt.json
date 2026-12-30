@@ -1,0 +1,11 @@
+{
+  "name": "health",
+  "canonical": "https://oriz.in/health/",
+  "light": true,
+  "startupWrites": [],
+  "href": "/health/THIRD_PARTY_NOTICES.txt",
+  "status": 200,
+  "noticeSha256": "b4cba37e66572a008e9a1870d053dc1b5975ece7ec413a7f9096989acb2140de",
+  "matchesFile": true,
+  "pass": true
+}

@@ -1,0 +1,89 @@
+{
+  "name": "health",
+  "out": "C:\\ws\\repos\\own\\public\\oriz-site\\subs\\oriz-health\\site\\dist",
+  "build": "pass",
+  "test": {
+    "command": "node --test test/shell.test.mjs",
+    "status": 0,
+    "signal": null,
+    "tail": "✔ index.html: kit header with no pills (10.8968ms)\n✔ index.html: kit sidebar with site links (6.8779ms)\n✔ index.html: kit footer says MIT and Cookies (3.4802ms)\n✔ index.html: kit page frame (5.3256ms)\n✔ 404.html: kit header with no pills (3.821ms)\n✔ 404.html: kit sidebar with site links (4.3814ms)\n✔ 404.html: kit footer says MIT and Cookies (4.4858ms)\n✔ 404.html: kit page frame (12.9205ms)\n✔ index.html: link grid uses kit cards with descriptions (5.349ms)\nℹ tests 9\nℹ suites 0\nℹ pass 9\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 371.4588\n"
+  },
+  "files": 8,
+  "treeSha256": "df2bb80eba18bcddca0b5b8a6860e760db62b8162900c4e0db9ad4def1f29ea6",
+  "noticeSha256": "5991dfc9874918cc1304e77833f45433ffbb74d71424f26131ed9fc0a8b5b9af",
+  "inventory": [
+    {
+      "file": "404.html",
+      "sha256": "47c483001c7e9adf55cb7a35413da303987b6810f853d90a11f731eb92822f2b"
+    },
+    {
+      "file": "THIRD_PARTY_NOTICES.txt",
+      "sha256": "5991dfc9874918cc1304e77833f45433ffbb74d71424f26131ed9fc0a8b5b9af"
+    },
+    {
+      "file": "_astro/SiteLayout.Bao2KIBm.css",
+      "sha256": "7affdbcebacc0ea4b7cf8c59da0806441a647e7fb913bbbf498ce64505b69ca7"
+    },
+    {
+      "file": "_astro/client.BAz-NuVa.js",
+      "sha256": "da85546ee50ac652c8cb079eae1cd206daf6a226900601e7a609df2bc2e89d89"
+    },
+    {
+      "file": "_astro/command-palette.C31dTgQo.js",
+      "sha256": "06af2c4145a607eac84ded71c9dc39e827a38a8cc18e3c35268ec76fdc1fa546"
+    },
+    {
+      "file": "_astro/react-dom.CgtijkOq.js",
+      "sha256": "c9017dc210909c12a8aca59b025c18ff17b36f4ba84101fa4fb2aca8ae06d137"
+    },
+    {
+      "file": "favicon.svg",
+      "sha256": "2eb8ab1fb062cdaa4b8ddff0fdd495c034cf49f9ecb3b48c7e9b6d491eb017d5"
+    },
+    {
+      "file": "index.html",
+      "sha256": "f3989376faefebe2bee2476866a4fc6b6e79e88e123cb4ffeaa194c6ba264351"
+    }
+  ],
+  "pages": [
+    {
+      "file": "404.html",
+      "canonical": "https://oriz.in/health/404/",
+      "initializer": true,
+      "header": true,
+      "main": true,
+      "footer": true,
+      "noticeLink": true,
+      "assets": [
+        "/health/_astro/SiteLayout.Bao2KIBm.css"
+      ],
+      "missing": []
+    },
+    {
+      "file": "index.html",
+      "canonical": "https://oriz.in/health/",
+      "initializer": true,
+      "header": true,
+      "main": true,
+      "footer": true,
+      "noticeLink": true,
+      "assets": [
+        "/health/_astro/SiteLayout.Bao2KIBm.css"
+      ],
+      "missing": []
+    }
+  ],
+  "stagePriority": [
+    "dist"
+  ],
+  "checks": {
+    "indexCanonical": true,
+    "pages": true,
+    "notice": true,
+    "priority": true
+  },
+  "noticePostbuild": {
+    "sourceOutputEqual": true,
+    "reason": "Reviewed AriaKit attribution aligned to settled Watch Order notice and copied after build"
+  }
+}

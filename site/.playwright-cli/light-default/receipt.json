@@ -1,0 +1,199 @@
+{
+  "name": "health",
+  "out": "C:/ws/repos/own/public/oriz-site/subs/oriz-health/site/dist",
+  "files": 7,
+  "treeSha256": "8101ea6692f8daf467ba2d7b9beefb280d86d69966efa8816e220639f6def086",
+  "inventory": [
+    {
+      "file": "404.html",
+      "sha256": "57f736942e8abcbb168a31a80d2c20235cc1ce9f8406e56b966754d0fe51c028"
+    },
+    {
+      "file": "_astro/SiteLayout.gOFBtHCh.css",
+      "sha256": "04d983647f0ca1b5275817b6df7a835fa017b4da646428ed5c38dbd28ab8a79a"
+    },
+    {
+      "file": "_astro/client.BAz-NuVa.js",
+      "sha256": "da85546ee50ac652c8cb079eae1cd206daf6a226900601e7a609df2bc2e89d89"
+    },
+    {
+      "file": "_astro/command-palette.C31dTgQo.js",
+      "sha256": "06af2c4145a607eac84ded71c9dc39e827a38a8cc18e3c35268ec76fdc1fa546"
+    },
+    {
+      "file": "_astro/react-dom.CgtijkOq.js",
+      "sha256": "c9017dc210909c12a8aca59b025c18ff17b36f4ba84101fa4fb2aca8ae06d137"
+    },
+    {
+      "file": "favicon.svg",
+      "sha256": "2eb8ab1fb062cdaa4b8ddff0fdd495c034cf49f9ecb3b48c7e9b6d491eb017d5"
+    },
+    {
+      "file": "index.html",
+      "sha256": "e2141da5ca73caf864793c1d650a0698f434823e1fee3cd5ddb6cb9fcfbb5084"
+    }
+  ],
+  "html": [
+    {
+      "file": "404.html",
+      "initializer": true,
+      "header": true,
+      "main": true,
+      "footer": true,
+      "assets": [
+        "/health/_astro/SiteLayout.gOFBtHCh.css"
+      ]
+    },
+    {
+      "file": "index.html",
+      "initializer": true,
+      "header": true,
+      "main": true,
+      "footer": true,
+      "assets": [
+        "/health/_astro/SiteLayout.gOFBtHCh.css"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "choice": "unset",
+      "initial": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "navigation": true
+    },
+    {
+      "choice": "invalid",
+      "initial": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      }
+    },
+    {
+      "choice": "blocked",
+      "initial": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      }
+    },
+    {
+      "choice": "light",
+      "initial": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "reload": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "mobile": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      }
+    },
+    {
+      "choice": "dark",
+      "initial": {
+        "dark": true,
+        "scheme": "dark",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "reload": {
+        "dark": true,
+        "scheme": "dark",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "mobile": {
+        "dark": true,
+        "scheme": "dark",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      }
+    },
+    {
+      "choice": "system",
+      "initial": {
+        "dark": true,
+        "scheme": "dark",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "osLight": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "reload": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "osDark": {
+        "dark": true,
+        "scheme": "dark",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      }
+    }
+  ],
+  "stagePriority": [
+    "dist"
+  ]
+}
